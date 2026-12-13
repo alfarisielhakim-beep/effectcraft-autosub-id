@@ -1,0 +1,10 @@
+.venv/
+bin/
+cache/
+jobs/
+models/
+python/
+__pycache__/
+*.pyc
+*.srt
+_bridge_test*
